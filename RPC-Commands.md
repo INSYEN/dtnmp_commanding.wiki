@@ -17,6 +17,7 @@ Syntactically, this is strange, since data MIDs can contain parameters. If this 
     ipn:1.1\reports.time=0,10,1,{PARAMETRIZED_DATA,1,2,3},{ICI_SMALL_POOL_SIZE};
 
 For another example, in order to register node ipn:2.1 on the manager:
+
     ipn:2.1\manager.register;
 
 ###Available Commands:
